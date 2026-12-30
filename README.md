@@ -1,4 +1,4 @@
-# Sinhala–English Neural Translation using Transformers
+# Sinhala–English Machine Translation using Transformers
 
 This project evaluates the translation performance of a **Transformer-based neural machine translation model** for the **Sinhala–English low-resource language pair**, comparing **general attention** and **additive attention mechanisms**. The translation direction considered in this study is **English → Sinhala**.
 
